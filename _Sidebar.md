@@ -3,10 +3,10 @@
 ### Wiki
 - [Home](https://github.com/JacobSampson/cicadas/wiki)
 
-### Canon
-- [Product Overview](https://github.com/JacobSampson/cicadas/wiki/canon/product-overview)
-- [Canon Summary](https://github.com/JacobSampson/cicadas/wiki/canon/summary)
-- [Tech Overview](https://github.com/JacobSampson/cicadas/wiki/canon/tech-overview)
+### Canon (wiki)
+- [Product Overview](https://github.com/JacobSampson/cicadas/wiki/product-overview)
+- [Canon Summary](https://github.com/JacobSampson/cicadas/wiki/summary)
+- [Tech Overview](https://github.com/JacobSampson/cicadas/wiki/tech-overview)
 
-### Archive
-- [Full archive index →](https://github.com/JacobSampson/cicadas/wiki/Home#archive)
+### More
+- [Archive, drafts, active, modules →](https://github.com/JacobSampson/cicadas/wiki#archive)
