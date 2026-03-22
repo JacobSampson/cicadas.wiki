@@ -1,3 +1,5 @@
+<!-- cicadas-wiki section=canon kind=tech-overview title="Tech Overview" relpath=canon/tech-overview.md -->
+
 # Tech Overview
 
 > Canon document. Updated by the Synthesis agent at the close of each initiative.

@@ -1,3 +1,4 @@
+<!-- cicadas-wiki section=canon kind=summary title="Canon Summary" relpath=canon/summary.md -->
 
 # Canon Summary
 

@@ -1,3 +1,5 @@
+<!-- cicadas-wiki section=canon kind=product-overview title="Product Overview" relpath=canon/product-overview.md -->
+
 # Product Overview
 
 > Canon document. Updated by the Synthesis agent at the close of each initiative.
