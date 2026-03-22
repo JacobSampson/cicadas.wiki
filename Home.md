@@ -16,7 +16,10 @@ Authoritative documentation synthesized from code at initiative completion.
 
 ## Active initiatives
 
-_No active specs._
+
+### `repo-scoped`
+
+- [Tweaklet: repo-scoped](https://raw.githubusercontent.com/wiki/JacobSampson/cicadas/active/repo-scoped/tweaklet.md)
 
 ## Drafts
 
