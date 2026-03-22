@@ -8,5 +8,13 @@
       "created_at": "2026-03-22T22:20:09.439693+00:00"
     }
   },
-  "branches": {}
+  "branches": {
+    "tweak/repo-scoped": {
+      "intent": "Add repo scoping to registry entries with CICADAS_DEFAULT_ORG env var",
+      "modules": [],
+      "owner": "unknown",
+      "created_at": "2026-03-22T22:20:18.116793+00:00",
+      "initiative": "repo-scoped"
+    }
+  }
 }
